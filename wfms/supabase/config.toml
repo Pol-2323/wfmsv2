@@ -1,0 +1,7 @@
+project_id = "hhovmvnevkjbhhmppimj"
+
+[functions.create-wfms-account]
+verify_jwt = true
+
+[functions.delete-wfms-account]
+verify_jwt = true
